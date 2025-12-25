@@ -139,7 +139,7 @@ def find_channel_folder(window):
     """
 
     for folder in window.folders():
-        for file_name in ['channel.json', 'repository.json', 'tests/test.py']:
+        for file_name in ['channel.json', 'repository.json', 'repository/0-9.json', 'repository/a.json', 'repository/z.json']:
             if not os.path.exists(os.path.join(folder, file_name)):
                 break
         # This is only run if all files were found
